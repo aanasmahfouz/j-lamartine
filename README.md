@@ -16,6 +16,17 @@
   <img src="https://img.shields.io/badge/i18n-EN_%7C_AR_(RTL)-8d8277?style=for-the-badge" alt="Bilingual EN and AR" />
 </p>
 
+<p>
+  <a href="https://j-lamartine.vercel.app/en">
+    <img src="https://img.shields.io/badge/Live_Demo_(EN)-j--lamartine.vercel.app-262626?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo English" />
+  </a>
+  <a href="https://j-lamartine.vercel.app/ar">
+    <img src="https://img.shields.io/badge/Live_Demo_(AR_%D8%B9%D8%B1%D8%A8%D9%8A)-j--lamartine.vercel.app%2Far-8d8277?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo Arabic" />
+  </a>
+</p>
+
+**Live Storefront:** [https://j-lamartine.vercel.app](https://j-lamartine.vercel.app) · [English (`/en`)](https://j-lamartine.vercel.app/en) · [العربية (`/ar`)](https://j-lamartine.vercel.app/ar)
+
 <br />
 
 <img src="./docs/screenshots/hero-en.png" alt="J.Lamartine — Winter Edit English Flagship Hero" width="100%" />
